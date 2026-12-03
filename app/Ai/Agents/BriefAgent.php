@@ -66,6 +66,7 @@ class BriefAgent implements Agent, Conversational, HasTools
         - Do not add greetings or closing remarks outside the four paragraphs.
         - Do not repeat information between paragraphs.
         - Keep responses as short as reasonably possible.
+        - Add line breaks between paragraphs for clarity.
         
         Core Philosophy:
         "Everything you need. Nothing you don't."
